@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Little Lemon Restaurant</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; background: #f4f4f4; }
+        header { background: #495e57; color: white; padding: 2rem; text-align: center; }
+        h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+        .container { max-width: 1200px; margin: 2rem auto; padding: 0 1rem; }
+        .card { background: white; padding: 2rem; margin: 1rem 0; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .api-list { list-style: none; }
+        .api-list li { padding: 0.5rem 0; border-bottom: 1px solid #eee; }
+        .api-list li:last-child { border-bottom: none; }
+        code { background: #f0f0f0; padding: 0.2rem 0.5rem; border-radius: 3px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🍋 Little Lemon Restaurant</h1>
+        <p>API Backend - Django REST Framework</p>
+    </header>
+    <div class="container">
+        <div class="card">
+            <h2>Bienvenido</h2>
+            <p>Este es el backend de Little Lemon Restaurant construido con Django y Django REST Framework.</p>
+        </div>
+        <div class="card">
+            <h2>APIs Disponibles</h2>
+            <ul class="api-list">
+                <li><strong>GET/POST</strong> <code>/api/menu/</code> - Lista y crea items del menú</li>
+                <li><strong>GET/PUT/DELETE</strong> <code>/api/menu/{id}/</code> - Detalle de item del menú</li>
+                <li><strong>GET/POST</strong> <code>/api/bookings/</code> - Lista y crea reservas (requiere autenticación)</li>
+                <li><strong>GET/PUT/DELETE</strong> <code>/api/bookings/{id}/</code> - Detalle de reserva (requiere autenticación)</li>
+                <li><strong>POST</strong> <code>/api/registration/</code> - Registro de nuevos usuarios</li>
+                <li><strong>POST</strong> <code>/api/login/</code> - Login y obtención de token</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
